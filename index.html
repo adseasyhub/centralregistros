@@ -964,7 +964,11 @@
       if (!uf) {
         document.getElementById('sumCartorio').textContent = 'R$ 0,00';
         document.getElementById('sumIntermediacao').textContent = 'R$ 0,00';
+        document.getElementById('sumOpcionais').textContent = 'R$ 0,00';
         document.getElementById('sumTotal').textContent = 'R$ 0,00';
+        document.getElementById('rowBusca').style.display = 'none';
+        document.getElementById('rowFrete').style.display = 'none';
+        document.getElementById('rowOpcionais').style.display = 'none';
         return;
       }
 
